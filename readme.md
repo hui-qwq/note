@@ -1,18 +1,35 @@
 # 学习笔记
 
-这里存放我学习过程中的所有笔记，覆盖操作系统、Redis、Java/Spring、Git、Python、算法等主题。
+这里存放我学习过程中的所有笔记，覆盖算法、操作系统、Git、Python、Redis、Java/Spring 等主题。
 部分笔记由 AI 辅助整理，围绕我自己的疑惑点展开，尽量只记录重要的、容易忘的部分。
 
 | 主题 | 目录 | 内容 |
 | --- | --- | --- |
+| 算法 | [Algorithm](Algorithm) | C++17 竞赛算法模板：数论、字符串、图论、数据结构、计算几何、题目索引 |
 | 操作系统 | [OS_learning](OS_learning) | 《操作系统导论》(OSTEP) 读书笔记：进程、调度、内存、并发、文件系统、I/O |
-| Redis | [redis](redis) | 数据类型、缓存穿透/击穿/雪崩、缓存一致性、分布式锁 |
-| Java / Spring | [java_deeplearning](java_deeplearning) | Spring 常用注解、MyBatis、jar 包、Java 操作 Redis |
 | Git | [gits_learning](gits_learning) | 安装、概述、常用命令、分支、团队协作、GitHub |
 | Python | [Python](Python) | 基础语法、列表、元组 |
-| 算法 | [Algorithm](Algorithm) | C++17 竞赛算法模板：数论、字符串、图论、数据结构、计算几何、题目索引 |
 | 其他 | [other](other) | cron 表达式、Maven、单体项目与微服务 |
 | English | [English](English) | 英语单词积累 |
+| Java / Spring | [java_deeplearning](java_deeplearning) | Spring 常用注解、MyBatis、jar 包、Java 操作 Redis |
+| Redis | [redis](redis) | 数据类型、缓存穿透/击穿/雪崩、缓存一致性、分布式锁 |
+
+---
+
+## 算法
+
+整理自《huihui 算法模板手册》（原 Notion 笔记「huihui大算法」），代码统一使用 C++17，`N` 按题目规模调整，模板可直接使用。
+
+| 笔记 | 内容 |
+| --- | --- |
+| [第一章 通用框架](Algorithm/1通用框架.md) | 头文件与常用宏、快读快写、取模封装、inline |
+| [第二章 数论](Algorithm/2数论.md) | 快速幂、矩阵快速幂、质数筛、欧拉函数、逆元、exgcd、整除分块、Miller-Rabin、异或哈希、组合数、FFT/NTT/FWT |
+| [第三章 字符串](Algorithm/3字符串.md) | KMP、Z 算法、Manacher、字符串哈希、AC 自动机 |
+| [第四章 图论](Algorithm/4图论.md) | 链式前向星、并查集、最短路、最小生成树、Tarjan SCC、LCA、DSU on Tree、树的直径与重心、树链剖分、二分图匹配、欧拉回路、网络流、费用流 |
+| [第五章 数据结构](Algorithm/5数据结构.md) | 位运算技巧、ST 表、可持久化线段树、左偏树、线性基 |
+| [第六章 计算几何](Algorithm/6计算几何.md) | 凸包（Andrew / Graham）、旋转卡壳 |
+| [第七章 其他](Algorithm/7其他.md) | 三分、SOSDP、高斯消元 |
+| [附录：题目索引](Algorithm/8题目索引.md) | 按主题分类的刷题清单 |
 
 ---
 
@@ -59,41 +76,48 @@
 
 ---
 
-## Redis
+## Git
 
-### 基础
-
-| 笔记 | 内容 |
-| --- | --- |
-| [Redis 特性](redis/redis特性.md) | 单线程、基于内存、持久化、集群等特性 |
-| [NoSQL](redis/NoSQL.md) | NoSQL 与 Redis 的基本概念 |
-| [Key 的层级结构](redis/key的层级结构.md) | 用冒号组织多层 key |
-
-### 常见数据类型
+按学习顺序排列：安装 → 概述 → 常用命令 → 分支 → 团队协作 → GitHub 操作。
 
 | 笔记 | 内容 |
 | --- | --- |
-| [String](redis/常见数据类型/String常用命令和概念.md) | String 的常用命令与概念 |
-| [List](redis/常见数据类型/List常见命令和相关概念.md) | List 的常用命令与概念 |
-| [Hash](redis/常见数据类型/Hash常用命令和相关概念.md) | Hash 的常用命令与概念 |
-| [Set](redis/常见数据类型/Set常见命令和概念.md) | Set 的常用命令与概念 |
-| [ZSet](redis/常见数据类型/ZSet常用命令和概念.md) | ZSet 的常用命令与概念 |
+| [Git 安装](gits_learning/git安装.md) | 安装步骤 |
+| [Git 概述](gits_learning/git概述.md) | 基本概念与工作原理 |
+| [Git 常用命令](gits_learning/git常用命令.md) | 日常命令速查 |
+| [Git 分支](gits_learning/git分支.md) | 分支的创建与合并 |
+| [Git 团队协作](gits_learning/git团队协作.md) | 多人协作流程 |
+| [GitHub 操作](gits_learning/github操作.md) | 远程仓库相关操作 |
 
-### 缓存问题
+---
 
-| 笔记 | 内容 |
-| --- | --- |
-| [缓存穿透](redis/缓存穿透.md) | 缓存穿透的成因与解决方案 |
-| [缓存击穿](redis/缓存击穿.md) | 缓存击穿的成因与解决方案 |
-| [缓存雪崩](redis/缓存雪崩.md) | 缓存雪崩的成因与解决方案 |
-| [缓存一致性](redis/一致性问题.md) | Cache Aside、先更新库再删缓存、最终一致性 |
-
-### 分布式锁
+## Python
 
 | 笔记 | 内容 |
 | --- | --- |
-| [Redisson RLock 与看门狗](redis/RLock和看门狗.md) | 可重入锁与自动续期机制 |
-| [MultiLock 与 RedLock](redis/multilock和RedLock.md) | 联锁与红锁方案 |
+| [变量和运算符](Python/基础语法/变量和运算符.md) | 变量、数据类型、字符串 |
+| [分支语句](Python/基础语法/分支语句.md) | if 分支 |
+| [循环语句](Python/基础语法/循环语句.md) | while / for / range |
+| [列表](Python/列表.md) | 列表的基本用法 |
+| [元组](Python/元组.md) | 元组的基本用法 |
+
+---
+
+## 其他
+
+| 笔记 | 内容 |
+| --- | --- |
+| [cron 表达式](other/cron表达式.md) | 定时任务表达式格式说明 |
+| [Maven 子项目引用父项目 jar 包](other/maven子项目引用父项目jar包.md) | 父子 POM 的依赖继承 |
+| [单体项目与微服务](other/单体项目与微服务.md) | 两种架构的对比 |
+
+---
+
+## English
+
+| 笔记 | 内容 |
+| --- | --- |
+| [Part 1](English/part1.md) | 英语单词积累（持续更新） |
 
 ---
 
@@ -129,65 +153,41 @@
 
 ---
 
-## Git
+## Redis
 
-按学习顺序排列：安装 → 概述 → 常用命令 → 分支 → 团队协作 → GitHub 操作。
-
-| 笔记 | 内容 |
-| --- | --- |
-| [Git 安装](gits_learning/git安装.md) | 安装步骤 |
-| [Git 概述](gits_learning/git概述.md) | 基本概念与工作原理 |
-| [Git 常用命令](gits_learning/git常用命令.md) | 日常命令速查 |
-| [Git 分支](gits_learning/git分支.md) | 分支的创建与合并 |
-| [Git 团队协作](gits_learning/git团队协作.md) | 多人协作流程 |
-| [GitHub 操作](gits_learning/github操作.md) | 远程仓库相关操作 |
-
----
-
-## Python
+### 基础
 
 | 笔记 | 内容 |
 | --- | --- |
-| [变量和运算符](Python/基础语法/变量和运算符.md) | 变量、数据类型、字符串 |
-| [分支语句](Python/基础语法/分支语句.md) | if 分支 |
-| [循环语句](Python/基础语法/循环语句.md) | while / for / range |
-| [列表](Python/列表.md) | 列表的基本用法 |
-| [元组](Python/元组.md) | 元组的基本用法 |
+| [Redis 特性](redis/redis特性.md) | 单线程、基于内存、持久化、集群等特性 |
+| [NoSQL](redis/NoSQL.md) | NoSQL 与 Redis 的基本概念 |
+| [Key 的层级结构](redis/key的层级结构.md) | 用冒号组织多层 key |
 
----
-
-## 算法
-
-整理自《huihui 算法模板手册》（原 Notion 笔记「huihui大算法」），代码统一使用 C++17，`N` 按题目规模调整，模板可直接使用。
+### 常见数据类型
 
 | 笔记 | 内容 |
 | --- | --- |
-| [第一章 通用框架](Algorithm/1通用框架.md) | 头文件与常用宏、快读快写、取模封装、inline |
-| [第二章 数论](Algorithm/2数论.md) | 快速幂、矩阵快速幂、质数筛、欧拉函数、逆元、exgcd、整除分块、Miller-Rabin、异或哈希、组合数、FFT/NTT/FWT |
-| [第三章 字符串](Algorithm/3字符串.md) | KMP、Z 算法、Manacher、字符串哈希、AC 自动机 |
-| [第四章 图论](Algorithm/4图论.md) | 链式前向星、并查集、最短路、最小生成树、Tarjan SCC、LCA、DSU on Tree、树的直径与重心、树链剖分、二分图匹配、欧拉回路、网络流、费用流 |
-| [第五章 数据结构](Algorithm/5数据结构.md) | 位运算技巧、ST 表、可持久化线段树、左偏树、线性基 |
-| [第六章 计算几何](Algorithm/6计算几何.md) | 凸包（Andrew / Graham）、旋转卡壳 |
-| [第七章 其他](Algorithm/7其他.md) | 三分、SOSDP、高斯消元 |
-| [附录：题目索引](Algorithm/8题目索引.md) | 按主题分类的刷题清单 |
+| [String](redis/常见数据类型/String常用命令和概念.md) | String 的常用命令与概念 |
+| [List](redis/常见数据类型/List常见命令和相关概念.md) | List 的常用命令与概念 |
+| [Hash](redis/常见数据类型/Hash常用命令和相关概念.md) | Hash 的常用命令与概念 |
+| [Set](redis/常见数据类型/Set常见命令和概念.md) | Set 的常用命令与概念 |
+| [ZSet](redis/常见数据类型/ZSet常用命令和概念.md) | ZSet 的常用命令与概念 |
 
----
-
-## 其他
+### 缓存问题
 
 | 笔记 | 内容 |
 | --- | --- |
-| [cron 表达式](other/cron表达式.md) | 定时任务表达式格式说明 |
-| [Maven 子项目引用父项目 jar 包](other/maven子项目引用父项目jar包.md) | 父子 POM 的依赖继承 |
-| [单体项目与微服务](other/单体项目与微服务.md) | 两种架构的对比 |
+| [缓存穿透](redis/缓存穿透.md) | 缓存穿透的成因与解决方案 |
+| [缓存击穿](redis/缓存击穿.md) | 缓存击穿的成因与解决方案 |
+| [缓存雪崩](redis/缓存雪崩.md) | 缓存雪崩的成因与解决方案 |
+| [缓存一致性](redis/一致性问题.md) | Cache Aside、先更新库再删缓存、最终一致性 |
 
----
-
-## English
+### 分布式锁
 
 | 笔记 | 内容 |
 | --- | --- |
-| [Part 1](English/part1.md) | 英语单词积累（持续更新） |
+| [Redisson RLock 与看门狗](redis/RLock和看门狗.md) | 可重入锁与自动续期机制 |
+| [MultiLock 与 RedLock](redis/multilock和RedLock.md) | 联锁与红锁方案 |
 
 ---
 
