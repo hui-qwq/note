@@ -1,6 +1,6 @@
 # 学习笔记
 
-这里存放我学习过程中的所有笔记，覆盖操作系统、Redis、Java/Spring、Git、Python 等主题。
+这里存放我学习过程中的所有笔记，覆盖操作系统、Redis、Java/Spring、Git、Python、算法等主题。
 部分笔记由 AI 辅助整理，围绕我自己的疑惑点展开，尽量只记录重要的、容易忘的部分。
 
 | 主题 | 目录 | 内容 |
@@ -10,6 +10,7 @@
 | Java / Spring | [java_deeplearning](java_deeplearning) | Spring 常用注解、MyBatis、jar 包、Java 操作 Redis |
 | Git | [gits_learning](gits_learning) | 安装、概述、常用命令、分支、团队协作、GitHub |
 | Python | [Python](Python) | 基础语法、列表、元组 |
+| 算法 | [Algorithm](Algorithm) | C++17 竞赛算法模板：数论、字符串、图论、数据结构、计算几何、题目索引 |
 | 其他 | [other](other) | cron 表达式、Maven、单体项目与微服务 |
 | English | [English](English) | 英语单词积累 |
 
@@ -155,6 +156,23 @@
 
 ---
 
+## 算法
+
+整理自《huihui 算法模板手册》（原 Notion 笔记「huihui大算法」），代码统一使用 C++17，`N` 按题目规模调整，模板可直接使用。
+
+| 笔记 | 内容 |
+| --- | --- |
+| [第一章 通用框架](Algorithm/1通用框架.md) | 头文件与常用宏、快读快写、取模封装、inline |
+| [第二章 数论](Algorithm/2数论.md) | 快速幂、矩阵快速幂、质数筛、欧拉函数、逆元、exgcd、整除分块、Miller-Rabin、异或哈希、组合数、FFT/NTT/FWT |
+| [第三章 字符串](Algorithm/3字符串.md) | KMP、Z 算法、Manacher、字符串哈希、AC 自动机 |
+| [第四章 图论](Algorithm/4图论.md) | 链式前向星、并查集、最短路、最小生成树、Tarjan SCC、LCA、DSU on Tree、树的直径与重心、树链剖分、二分图匹配、欧拉回路、网络流、费用流 |
+| [第五章 数据结构](Algorithm/5数据结构.md) | 位运算技巧、ST 表、可持久化线段树、左偏树、线性基 |
+| [第六章 计算几何](Algorithm/6计算几何.md) | 凸包（Andrew / Graham）、旋转卡壳 |
+| [第七章 其他](Algorithm/7其他.md) | 三分、SOSDP、高斯消元 |
+| [附录：题目索引](Algorithm/8题目索引.md) | 按主题分类的刷题清单 |
+
+---
+
 ## 其他
 
 | 笔记 | 内容 |
@@ -176,6 +194,5 @@
 ## 计划 / 待补充
 
 - C++ / CMU 15-445 数据库相关笔记
-- 算法相关学习
 - Python LangChain、LangGraph
 - Spring ThreadLocal 笔记（目前为空文件）
